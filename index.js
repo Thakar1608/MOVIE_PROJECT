@@ -30,10 +30,10 @@ app.use((req, res, next) => {
 });
 
 
-import bookRoutes from "./routes/bookRoutes.js";
+import movieRoutes from "./routes/movieRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
 
-app.use("/", bookRoutes);
+app.use("/", movieRoutes);
 app.use("/", userRoutes);
 
 app.listen(PORT, () => {

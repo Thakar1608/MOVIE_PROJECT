@@ -54,7 +54,7 @@ export const loginUser = async (req, res) => {
             maxAge: 24 * 60 * 60 * 1000,
         });
 
-        res.redirect("/manage-books");
+        res.redirect("/manage-movies");
     } catch (error) {
         console.error("Error in loginUser:", error);
         res.status(500).send("Unable to login.");

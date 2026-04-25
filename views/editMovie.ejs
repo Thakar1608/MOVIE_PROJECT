@@ -1,0 +1,29 @@
+<%- include('header',{title:"Update Movie"}) %>
+<form class="form-container" action="/edit/<%= movie.id %>" method="POST">
+    <h1>Update Movie</h1>
+    <div>
+        <label>Title</label>
+        <input type="text" name="title" value="<%= movie.title %>">
+    </div>
+    <div>
+        <label>Description</label>
+        <input type="text" name="description" value="<%= movie.description %>">
+    </div>
+    <div>
+        <label>Image URL</label>
+        <input type="text" name="image" value="<%= movie.image %>">
+    </div>
+    <div>
+        <label>Price</label>
+        <input type="text" name="price" value="<%= movie.price %>">
+    </div>
+    <div>
+        <label>Release Date</label>
+        <input type="text" name="release_date" value="<%= movie.release_date %>">
+    </div>
+    <div>
+        <label>Director</label>
+        <input type="text" name="director" value="<%= movie.director %>">
+    </div>
+    <button type="submit" class="submit-btn">Update</button>
+</form>

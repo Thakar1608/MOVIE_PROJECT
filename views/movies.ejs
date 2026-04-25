@@ -1,0 +1,16 @@
+<%- include('navbar') %>
+<h1 class="title">Explore Our Movies</h1>
+<div class="container">
+    <% movies.forEach((m)=>{ %>
+        <div class="card">
+            <img src="<%= m.image %>" alt="<%= m.title %>">
+            <div class="card-content">
+                <h3><%= m.title %></h3>
+                <p><%= m.description %></p>
+                <p class="meta">₹<%= m.price %> · <%= m.director %></p>
+                <p style="font-size:12px; color:#6b6b80; margin-bottom:14px;">Released: <%= m.release_date %></p>
+                <button>Watch Now</button>
+            </div>
+        </div>
+    <% }); %>
+</div>
